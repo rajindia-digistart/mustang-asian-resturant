@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title">ムスタング　アジアン　レストラン</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!-- hreflang for SEO (single-file site with client-side locale switching) -->
+    <link rel="alternate" href="index.html" hreflang="ja" />
+    <link rel="alternate" href="index.html?lang=en" hreflang="en" />
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo" data-i18n="brand">ムスタング　アジアン　レストラン</div>
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="#home" data-i18n="nav.home">ホーム</a></li>
+                <li><a href="#menu" data-i18n="nav.menu">メニュー</a></li>
+                <li><a href="#story" data-i18n="nav.story">私たちの物語</a></li>
+                <li><a href="#location" data-i18n="nav.location">場所</a></li>
+                <li><a href="#reservations" data-i18n="nav.reservations">予約</a></li>
+            </ul>
+        </nav>
+        <div class="lang-select">
+            <label for="lang" class="visually-hidden" data-i18n="lang.label">言語</label>
+            <select id="lang" class="styled-select" aria-label="Language selector">
+                <option value="ja">日本語</option>
+                <option value="en">English</option>
+            </select>
+        </div>
+        <!-- mobile nav toggle removed for simpler UI -->
+    </header>
+
+    <main>
+        <section class="hero-section" id="home">
+            <div class="hero-content">
+                <h1 data-i18n="hero.title">秘伝のレシピで仕立てた、五感を刺激するアジアンカレー。一口ごとに新しい発見を。</h1>
+                <p data-i18n="hero.subtitle">それは、ムスタン・アジアンの味。</p>
+                <a href="https://tabelog.com/en/tokyo/A1317/A131713/13303853/" class="cta-button" data-i18n="hero.cta" target="_blank" rel="noopener noreferrer">テーブルを予約する</a>
+            </div>
+        </section>
+
+        <section class="menu-snapshot-section" id="menu">
+            <h2 data-i18n="menu.title">看板料理</h2>
+            <div class="dishes-grid">
+            <div class="dish-card">
+                <div class="dish-photo placeholder-img"></div>
+                <h3 data-i18n="dish.ramen.title">東京クラシックラーメン</h3>
+                <p data-i18n="dish.ramen.desc">濃厚な豚骨スープ、手もみ麺、じっくり煮込んだチャーシュー。</p>
+            </div>
+            <div class="dish-card">
+                <div class="dish-photo placeholder-img"></div>
+                <h3 data-i18n="dish.sashimi.title">季節の刺身盛り合わせ</h3>
+                <p data-i18n="dish.sashimi.desc">築地から届く新鮮な魚を美しく盛り付け。</p>
+            </div>
+            <div class="dish-card">
+                <div class="dish-photo placeholder-img"></div>
+                <h3 data-i18n="dish.matcha.title">抹茶ティラミス</h3>
+                <p data-i18n="dish.matcha.desc">上質な宇治抹茶を使った繊細なフュージョンスイーツ。</p>
+            </div>
+            </div>
+            <a href="#" class="secondary-button" data-i18n="menu.viewFull">フルメニューを見る</a>
+        </section>
+
+        <section class="order-now-section alt-color" id="order-now" aria-labelledby="order-now-title" style="background: linear-gradient(180deg, #fff8f0 0%, #fff1e0 100%); padding: 2.5rem 1rem;">
+            <h2 id="order-now-title" data-i18n="order.title">今すぐ注文</h2>
+            <p class="order-subtitle" data-i18n="order.subtitle">お好みの方法で簡単にご注文ください</p>
+
+            <div class="order-icons" role="list" style="display:flex; gap:1rem; justify-content:start; align-items:center; flex-wrap:wrap;">
+            <a href="order-takeout.html" class="order-item" role="listitem" aria-label="テイクアウトページへ" data-i18n="order.takeout" style="display:flex; flex-direction:column; align-items:center; padding:0.75rem; border-radius:8px; text-decoration:none; color:inherit; min-width:108px;">
+            <!-- shopping bag / takeout icon -->
+            <svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M6 2l1 3h10l1-3h2v4H3V2h3zM4 8h16v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8zm6 2a3 3 0 0 0 6 0h-2a1 1 0 0 1-2 0H10z"/>
+            </svg>
+            <span class="order-label">テイクアウト</span>
+            </a>
+
+            <a href="order-delivery.html" class="order-item" role="listitem" aria-label="デリバリーページへ" data-i18n="order.delivery" style="display:flex; flex-direction:column; align-items:center; padding:0.75rem; border-radius:8px; text-decoration:none; color:inherit; min-width:108px;">
+            <!-- delivery / bike icon -->
+            <svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M3 3h11v6h4l3 4v5h-2a3 3 0 0 0-6 0H9a3 3 0 0 0-6 0H1V6a3 3 0 0 1 2-3zm2 12a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm12 0a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/>
+            </svg>
+            <span class="order-label">デリバリー</span>
+            </a>
+
+            <a href="order-reservation.html" class="order-item" role="listitem" aria-label="オンライン予約ページへ" data-i18n="order.reserve" style="display:flex; flex-direction:column; align-items:center; padding:0.75rem; border-radius:8px; text-decoration:none; color:inherit; min-width:108px;">
+            <!-- calendar / reservation icon -->
+            <svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M7 10h5v5H7v-5zm10-7h-1V1h-2v2H9V1H7v2H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM6 19V9h14v10H6z"/>
+            </svg>
+            <span class="order-label">オンライン予約</span>
+            </a>
+            </div>
+        </section>
+
+        <section class="about-section" id="story">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 data-i18n="about.title">私たちの物語</h2>
+                    <p data-i18n="about.text">2015年にケンジシェフによって創業されたザ・コージーコーナーは、誠実で質の高い料理への情熱の表れです。地元の食材と代々受け継がれた技法で、心温まるひと皿をお届けします。</p>
+                </div>
+                <div class="about-image placeholder-img"></div>
+            </div>
+        </section>
+
+        <section class="location-section" id="location">
+            <h2 data-i18n="location.title">アクセス</h2>
+            <div class="location-info">
+                <p>📍 <strong data-i18n="location.address_label">住所：</strong><span data-i18n="location.address">東京都大田区東馬込2丁目12-4</span></p>
+                <p>📞 <strong data-i18n="location.phone_label">電話：</strong><span data-i18n="location.phone">03-6429-8414</span></p>
+                <p>⏰ <strong data-i18n="location.hours_label">営業時間：</strong><span data-i18n="location.hours">火〜日 11:30 - 22:00（月休）</span></p>
+                <div class="map-placeholder">
+                    [埋め込み Google マップ（プレースホルダー）]
+                </div>
+            </div>
+        </section>
+
+        <section class="reservations-section" id="reservations">
+            <h2 data-i18n="reservations.title">予約</h2>
+            <div class="reservations-actions">
+                <a href="https://tabelog.com/en/tokyo/A1317/A131713/13303853/" class="cta-button" data-i18n="reservations.open" target="_blank" rel="noopener noreferrer">予約ページへ</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2024 DIGI スタート！ <a href="https://www.facebook.com/profile.php?id=61583067325281" target="_blank" rel="noopener noreferrer">Facebook</a></p>
+        <div class="social-links">
+            <a href="https://www.instagram.com/mustangasianrestaurant/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a> |
+            <a href="https://www.facebook.com/profile.php?id=61571101323530" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
